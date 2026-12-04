@@ -141,7 +141,8 @@
     {"id":"clock-rate-witness","domain":"mechanical-testing","roles":["observe","reason"]},
     {"id":"contact-cycle","domain":"mechanical-testing","roles":["observe"]},
     {"id":"flex-cycle","domain":"cable-diagnostics","roles":["observe"]},
-    {"id":"sky-glow","domain":"astronomy","roles":["observe"]}
+    {"id":"sky-glow","domain":"astronomy","roles":["observe"]},
+    {"id":"seal-sweep","domain":"home-maintenance","roles":["observe"]}
   ]
 }
 

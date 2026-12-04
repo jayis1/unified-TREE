@@ -3535,6 +3535,17 @@
         {"id": "doorway-beacon", "roles": ["observe"]},
         {"id": "hub", "roles": ["reason", "coordinate"]}
       ]
+    },
+    {
+      "id": "foodshare",
+      "title": "FoodShare — community meal surplus coordination",
+      "domain": "Community Meal Surplus Coordination",
+      "source_path": "foodshare",
+      "nodes": [
+        {"id": "gateway", "roles": ["reason", "coordinate"]},
+        {"id": "serving-station", "roles": ["observe"]},
+        {"id": "shelf-station", "roles": ["observe"]}
+      ]
     }
   ]
 }
