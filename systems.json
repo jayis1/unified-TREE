@@ -3546,6 +3546,17 @@
         {"id": "serving-station", "roles": ["observe"]},
         {"id": "shelf-station", "roles": ["observe"]}
       ]
+    },
+    {
+      "id": "nightpath",
+      "title": "NightPath — local household night wayfinding",
+      "domain": "Household Night Wayfinding",
+      "source_path": "nightpath",
+      "nodes": [
+        {"id": "gateway", "roles": ["reason", "coordinate"]},
+        {"id": "doorway-sentinel", "roles": ["observe"]},
+        {"id": "route-marker", "roles": ["act"]}
+      ]
     }
   ]
 }
